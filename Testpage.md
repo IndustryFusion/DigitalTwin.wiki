@@ -1,4 +1,4 @@
 Testpage
 
 
-![Alt text here](images/Test.svg)
+![Alt text here](https://github.com/IndustryFusion/DigitalTwin/blob/main/wiki/images/Test.svg)
