@@ -1,4 +1,7 @@
 # DigitalTwin Wiki
 
-* [Overview](https://github.com/IndustryFusion/DigitalTwin/wiki)
-	* [Testpage](https://github.com/IndustryFusion/DigitalTwin/wiki/Testpage)  
+* General
+	* [Overview](https://github.com/IndustryFusion/DigitalTwin/wiki)
+
+* Components
+	* [Kafka](https://github.com/IndustryFusion/DigitalTwin/wiki/Testpage)  
