@@ -1,7 +1,7 @@
 ## Description
 
 
-## Selected Framework
+## Selected Frameworks / Operators
 [Scorpio Broker](https://github.com/ScorpioBroker/ScorpioBroker)
 
 
