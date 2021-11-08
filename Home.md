@@ -1,3 +1,8 @@
 Welcome to the DigitalTwin wiki!
 
-[XLS](files/ScorpioBrokerapisList(FIWARE_8.1.0)_RBAC.xls)
+
+
+
+![DrawIO diagram](https://github.com/IndustryFusion/DigitalTwin/blob/main/wiki/images/Overview.svg)
+
+[Edit in diagrams.net](https://app.diagrams.net/#HIndustryFusion%2FDigitalTwin%2Fmain%2Fwiki%2Fimages%2FOverview.svg) (Updates visible after ~10 min.)
