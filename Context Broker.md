@@ -6,4 +6,4 @@
 
 
 ## Analysis / Documentation
-[XLS](https://github.com/IndustryFusion/DigitalTwin/blob/main/wiki/files/ScorpioBrokerapisList-FIWARE_8.1.0-RBAC.xls?raw=true)
+API-Analysis of Scorpio Broker [XLS-Document](https://github.com/IndustryFusion/DigitalTwin/blob/main/wiki/files/ScorpioBrokerapisList-FIWARE_8.1.0-RBAC.xls?raw=true)
